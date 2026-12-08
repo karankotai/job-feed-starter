@@ -1,12 +1,39 @@
 # Python
 __pycache__/
 *.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
 .venv/
 venv/
 env/
 
-# Testing
+# Testing / coverage
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Type / lint caches
+.mypy_cache/
+.ruff_cache/
+
+# Flask
+instance/
+
+# Secrets / local env
+.env
+.env.*
+.flaskenv
+
+# Logs
+*.log
+
+# IDE / editors
+.idea/
+.vscode/
 
 # OS
 .DS_Store
+Thumbs.db
