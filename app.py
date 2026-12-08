@@ -5,6 +5,9 @@ from jobfeed.feed import load, search
 
 app = Flask(__name__)
 
+@app.get("/")
+def index():
+    return jsonify({"message": "Hello, world!"})
 
 @app.get("/jobs")
 def list_jobs():
